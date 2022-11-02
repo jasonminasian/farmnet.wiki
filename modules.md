@@ -3,8 +3,8 @@ This is basically IOT (Internet of things). And the modules are the devices that
 
 A module can be made of many items. The basic item is the NodeMcu 12e board, and then sensors added as needed.
 - ex. NodeMcu 12e, dht22 sensor.
-
 This would be a basic thermometer.
+
 
 A module is made of 2 main parts.
 1. A NodeMcu 12e and sensors
