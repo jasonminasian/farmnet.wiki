@@ -1,5 +1,5 @@
 Welcome to the farmnet wiki!
-- ![Modules](https://myoctocat.com/assets/images/base-octocat.svg)
+- [Modules](https://github.com/jasonminasian/farmnet/wiki/modules)
 - Network
 - Raspberry Pi
 - Database
